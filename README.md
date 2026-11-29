@@ -55,6 +55,7 @@ Access your playlists here: [https://jogindharr.github.io/iptv/](https://jogindh
 | Acf | [`https://jogindharr.github.io/iptv/languages/acf.m3u`](https://jogindharr.github.io/iptv/languages/acf.m3u) |
 | Ach | [`https://jogindharr.github.io/iptv/languages/ach.m3u`](https://jogindharr.github.io/iptv/languages/ach.m3u) |
 | Adh | [`https://jogindharr.github.io/iptv/languages/adh.m3u`](https://jogindharr.github.io/iptv/languages/adh.m3u) |
+| Afg | [`https://jogindharr.github.io/iptv/languages/afg.m3u`](https://jogindharr.github.io/iptv/languages/afg.m3u) |
 | Afr | [`https://jogindharr.github.io/iptv/languages/afr.m3u`](https://jogindharr.github.io/iptv/languages/afr.m3u) |
 | Aho | [`https://jogindharr.github.io/iptv/languages/aho.m3u`](https://jogindharr.github.io/iptv/languages/aho.m3u) |
 | Aii | [`https://jogindharr.github.io/iptv/languages/aii.m3u`](https://jogindharr.github.io/iptv/languages/aii.m3u) |
