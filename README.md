@@ -157,6 +157,7 @@ Access your playlists here: [https://jogindharr.github.io/iptv/](https://jogindh
 | Lah | [`https://jogindharr.github.io/iptv/languages/lah.m3u`](https://jogindharr.github.io/iptv/languages/lah.m3u) |
 | Laj | [`https://jogindharr.github.io/iptv/languages/laj.m3u`](https://jogindharr.github.io/iptv/languages/laj.m3u) |
 | Lao | [`https://jogindharr.github.io/iptv/languages/lao.m3u`](https://jogindharr.github.io/iptv/languages/lao.m3u) |
+| Lat | [`https://jogindharr.github.io/iptv/languages/lat.m3u`](https://jogindharr.github.io/iptv/languages/lat.m3u) |
 | Lav | [`https://jogindharr.github.io/iptv/languages/lav.m3u`](https://jogindharr.github.io/iptv/languages/lav.m3u) |
 | Lee | [`https://jogindharr.github.io/iptv/languages/lee.m3u`](https://jogindharr.github.io/iptv/languages/lee.m3u) |
 | Lin | [`https://jogindharr.github.io/iptv/languages/lin.m3u`](https://jogindharr.github.io/iptv/languages/lin.m3u) |
@@ -186,6 +187,7 @@ Access your playlists here: [https://jogindharr.github.io/iptv/](https://jogindh
 | Nep | [`https://jogindharr.github.io/iptv/languages/nep.m3u`](https://jogindharr.github.io/iptv/languages/nep.m3u) |
 | Nld | [`https://jogindharr.github.io/iptv/languages/nld.m3u`](https://jogindharr.github.io/iptv/languages/nld.m3u) |
 | Nor | [`https://jogindharr.github.io/iptv/languages/nor.m3u`](https://jogindharr.github.io/iptv/languages/nor.m3u) |
+| Nya | [`https://jogindharr.github.io/iptv/languages/nya.m3u`](https://jogindharr.github.io/iptv/languages/nya.m3u) |
 | Nyn | [`https://jogindharr.github.io/iptv/languages/nyn.m3u`](https://jogindharr.github.io/iptv/languages/nyn.m3u) |
 | Nyo | [`https://jogindharr.github.io/iptv/languages/nyo.m3u`](https://jogindharr.github.io/iptv/languages/nyo.m3u) |
 | Ori | [`https://jogindharr.github.io/iptv/languages/ori.m3u`](https://jogindharr.github.io/iptv/languages/ori.m3u) |
