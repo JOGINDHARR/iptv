@@ -87,7 +87,6 @@ Access your playlists here: [https://jogindharr.github.io/iptv/](https://jogindh
 | Ckb | [`https://jogindharr.github.io/iptv/languages/ckb.m3u`](https://jogindharr.github.io/iptv/languages/ckb.m3u) |
 | Cmn | [`https://jogindharr.github.io/iptv/languages/cmn.m3u`](https://jogindharr.github.io/iptv/languages/cmn.m3u) |
 | Cnr | [`https://jogindharr.github.io/iptv/languages/cnr.m3u`](https://jogindharr.github.io/iptv/languages/cnr.m3u) |
-| Cnu | [`https://jogindharr.github.io/iptv/languages/cnu.m3u`](https://jogindharr.github.io/iptv/languages/cnu.m3u) |
 | Cym | [`https://jogindharr.github.io/iptv/languages/cym.m3u`](https://jogindharr.github.io/iptv/languages/cym.m3u) |
 | Czh | [`https://jogindharr.github.io/iptv/languages/czh.m3u`](https://jogindharr.github.io/iptv/languages/czh.m3u) |
 | Dan | [`https://jogindharr.github.io/iptv/languages/dan.m3u`](https://jogindharr.github.io/iptv/languages/dan.m3u) |
@@ -122,7 +121,6 @@ Access your playlists here: [https://jogindharr.github.io/iptv/](https://jogindh
 | Hat | [`https://jogindharr.github.io/iptv/languages/hat.m3u`](https://jogindharr.github.io/iptv/languages/hat.m3u) |
 | Hau | [`https://jogindharr.github.io/iptv/languages/hau.m3u`](https://jogindharr.github.io/iptv/languages/hau.m3u) |
 | Heb | [`https://jogindharr.github.io/iptv/languages/heb.m3u`](https://jogindharr.github.io/iptv/languages/heb.m3u) |
-| Her | [`https://jogindharr.github.io/iptv/languages/her.m3u`](https://jogindharr.github.io/iptv/languages/her.m3u) |
 | Hin | [`https://jogindharr.github.io/iptv/languages/hin.m3u`](https://jogindharr.github.io/iptv/languages/hin.m3u) |
 | Hmn | [`https://jogindharr.github.io/iptv/languages/hmn.m3u`](https://jogindharr.github.io/iptv/languages/hmn.m3u) |
 | Hmo | [`https://jogindharr.github.io/iptv/languages/hmo.m3u`](https://jogindharr.github.io/iptv/languages/hmo.m3u) |
@@ -181,7 +179,6 @@ Access your playlists here: [https://jogindharr.github.io/iptv/](https://jogindh
 | Mri | [`https://jogindharr.github.io/iptv/languages/mri.m3u`](https://jogindharr.github.io/iptv/languages/mri.m3u) |
 | Msa | [`https://jogindharr.github.io/iptv/languages/msa.m3u`](https://jogindharr.github.io/iptv/languages/msa.m3u) |
 | Mya | [`https://jogindharr.github.io/iptv/languages/mya.m3u`](https://jogindharr.github.io/iptv/languages/mya.m3u) |
-| Mzb | [`https://jogindharr.github.io/iptv/languages/mzb.m3u`](https://jogindharr.github.io/iptv/languages/mzb.m3u) |
 | Nan | [`https://jogindharr.github.io/iptv/languages/nan.m3u`](https://jogindharr.github.io/iptv/languages/nan.m3u) |
 | Nbl | [`https://jogindharr.github.io/iptv/languages/nbl.m3u`](https://jogindharr.github.io/iptv/languages/nbl.m3u) |
 | Nep | [`https://jogindharr.github.io/iptv/languages/nep.m3u`](https://jogindharr.github.io/iptv/languages/nep.m3u) |
