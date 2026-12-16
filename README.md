@@ -192,6 +192,7 @@ Access your playlists here: [https://jogindharr.github.io/iptv/](https://jogindh
 | Pam | [`https://jogindharr.github.io/iptv/languages/pam.m3u`](https://jogindharr.github.io/iptv/languages/pam.m3u) |
 | Pan | [`https://jogindharr.github.io/iptv/languages/pan.m3u`](https://jogindharr.github.io/iptv/languages/pan.m3u) |
 | Pap | [`https://jogindharr.github.io/iptv/languages/pap.m3u`](https://jogindharr.github.io/iptv/languages/pap.m3u) |
+| Pga | [`https://jogindharr.github.io/iptv/languages/pga.m3u`](https://jogindharr.github.io/iptv/languages/pga.m3u) |
 | Pol | [`https://jogindharr.github.io/iptv/languages/pol.m3u`](https://jogindharr.github.io/iptv/languages/pol.m3u) |
 | Por | [`https://jogindharr.github.io/iptv/languages/por.m3u`](https://jogindharr.github.io/iptv/languages/por.m3u) |
 | Prd | [`https://jogindharr.github.io/iptv/languages/prd.m3u`](https://jogindharr.github.io/iptv/languages/prd.m3u) |
