@@ -134,6 +134,7 @@ Access your playlists here: [https://jogindharr.github.io/iptv/](https://jogindh
 | Isl | [`https://jogindharr.github.io/iptv/languages/isl.m3u`](https://jogindharr.github.io/iptv/languages/isl.m3u) |
 | Ita | [`https://jogindharr.github.io/iptv/languages/ita.m3u`](https://jogindharr.github.io/iptv/languages/ita.m3u) |
 | Its | [`https://jogindharr.github.io/iptv/languages/its.m3u`](https://jogindharr.github.io/iptv/languages/its.m3u) |
+| Jad | [`https://jogindharr.github.io/iptv/languages/jad.m3u`](https://jogindharr.github.io/iptv/languages/jad.m3u) |
 | Jav | [`https://jogindharr.github.io/iptv/languages/jav.m3u`](https://jogindharr.github.io/iptv/languages/jav.m3u) |
 | Jpn | [`https://jogindharr.github.io/iptv/languages/jpn.m3u`](https://jogindharr.github.io/iptv/languages/jpn.m3u) |
 | Kab | [`https://jogindharr.github.io/iptv/languages/kab.m3u`](https://jogindharr.github.io/iptv/languages/kab.m3u) |
@@ -224,6 +225,7 @@ Access your playlists here: [https://jogindharr.github.io/iptv/](https://jogindh
 | Ssw | [`https://jogindharr.github.io/iptv/languages/ssw.m3u`](https://jogindharr.github.io/iptv/languages/ssw.m3u) |
 | Stj | [`https://jogindharr.github.io/iptv/languages/stj.m3u`](https://jogindharr.github.io/iptv/languages/stj.m3u) |
 | Sun | [`https://jogindharr.github.io/iptv/languages/sun.m3u`](https://jogindharr.github.io/iptv/languages/sun.m3u) |
+| Sus | [`https://jogindharr.github.io/iptv/languages/sus.m3u`](https://jogindharr.github.io/iptv/languages/sus.m3u) |
 | Svc | [`https://jogindharr.github.io/iptv/languages/svc.m3u`](https://jogindharr.github.io/iptv/languages/svc.m3u) |
 | Swa | [`https://jogindharr.github.io/iptv/languages/swa.m3u`](https://jogindharr.github.io/iptv/languages/swa.m3u) |
 | Swe | [`https://jogindharr.github.io/iptv/languages/swe.m3u`](https://jogindharr.github.io/iptv/languages/swe.m3u) |
